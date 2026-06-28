@@ -177,6 +177,7 @@ export default async function ProductDetailPage({ params }: PageProps) {
   let data;
   try {
     data = await fetchBlogDetail(slug);
+    console.log("Fetched data:", data); // Log the fetched data for debugging
   } catch {
     // Network/API failure → throw so ISR keeps old cached HTML
     throw new Error("Product detail API failed");
